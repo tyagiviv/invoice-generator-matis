@@ -37,7 +37,7 @@ config.*.ini
 /data/invoice_number.json
 
 # Keep uploaded logos private
-/public/logo.png
-/public/logo.jpg
-/public/logo.jpeg
+# /public/logo.png
+# /public/logo.jpg
+# /public/logo.jpeg
 >>>>>>> dev
